@@ -1,0 +1,22 @@
+# Virtual environments (anywhere in project)
+**/venv/
+
+# Env files (anywhere)
+**/*.env
+
+# YAML files (anywhere)
+**/*.yaml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / Editor configs
+.vscode/
+.idea/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
